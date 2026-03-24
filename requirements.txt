@@ -7,6 +7,6 @@ deprecation==2.1.0
 eyed3==0.9.7
 filetype==1.2.0
 packaging==24.0
-pillow==10.3.0
+pillow==12.1.1
 pygame==2.5.2
 toml==0.10.2
